@@ -591,7 +591,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [ ] Advanced chart customization
 - [ ] Mobile-responsive design improvements
 - [ ] Multi-language support
-
+- [ ] Shifting from langGraph to Google ADKs
 ---
 
 <div align="center">
