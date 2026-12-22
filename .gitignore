@@ -7,3 +7,10 @@ test.py
 presentation.md
 project_presentation.md
 workflow.md 
+node_modules/
+dist/
+.env
+.env.local
+__pycache__/
+*.pyc
+venv/
